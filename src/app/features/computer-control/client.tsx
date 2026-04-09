@@ -51,9 +51,9 @@ export default function ComputerControlClient() {
       capabilities={[
         {
           icon: Globe,
-          title: "Browser automation",
+          title: "Full computer control",
           description:
-            "Navigate websites, fill forms, extract data, manage accounts. Any workflow you do in a browser, your agent can handle.",
+            "Controls your screen, mouse, and keyboard. Navigate websites, fill forms, extract data, manage files. Anything you do on a computer, your agent handles.",
         },
         {
           icon: Paintbrush,

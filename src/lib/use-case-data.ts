@@ -203,9 +203,9 @@ export const useCases: UseCaseData[] = [
         icon: BarChart3,
       },
       {
-        title: "Browser automation",
+        title: "Full computer control",
         description:
-          "Fills forms, extracts data, navigates portals. Anything you do in a browser, your agent can do.",
+          "Controls your screen, mouse, and keyboard. Fills forms, extracts data, manages files. Anything you do on a computer, your agent can do.",
         icon: Bot,
       },
       {
