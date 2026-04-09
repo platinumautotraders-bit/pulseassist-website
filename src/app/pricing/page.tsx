@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Pricing — PulseAssist",
     description:
-      "Simple credit-based pricing. Starter $99/mo, Pro $249/mo, Business $499/mo. 14-day free trial.",
+      "Simple credit-based pricing. Starter $99/mo, Pro $249/mo, Business $499/mo.",
   },
 };
 
@@ -77,10 +77,10 @@ const faqData = {
     },
     {
       "@type": "Question",
-      name: "Is there a free trial?",
+      name: "How do I get started?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes — 14 days free on any plan. No credit card required to start. Full access to all features in your selected tier.",
+        text: "Pick a plan, sign up, and your agent goes live immediately. Full access to all features in your selected tier from day one.",
       },
     },
     {

@@ -285,7 +285,7 @@ export default function ContactClient() {
 
       <CTABanner
         headline="Rather just try it?"
-        subtitle="14-day free trial. No credit card required."
+        subtitle="Your AI is waiting. Start building something extraordinary."
       />
     </main>
   );

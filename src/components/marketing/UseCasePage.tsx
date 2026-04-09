@@ -272,7 +272,7 @@ export default function UseCasePage({ data }: UseCasePageProps) {
 
       <CTABanner
         headline={`Ready to get started?`}
-        subtitle="14-day free trial. No credit card required."
+        subtitle="Your AI is waiting. Start building something extraordinary."
         buttonText={data.cta}
       />
     </main>

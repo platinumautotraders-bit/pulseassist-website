@@ -138,9 +138,9 @@ const faqItems = [
       "Yes. Upgrades take effect immediately with prorated charges. Downgrades take effect at the next billing cycle. Your agent's identity, journal, and all data are preserved across plan changes.",
   },
   {
-    question: "Is there a free trial?",
+    question: "How do I get started?",
     answer:
-      "Yes — 14 days free on any plan. No credit card required to start. Full access to all features in your selected tier.",
+      "Pick a plan, sign up, and your agent goes live immediately. Full access to all features in your selected tier from day one.",
   },
   {
     question: "What happens to my agent if I cancel?",
@@ -196,8 +196,8 @@ export default function PricingClient() {
               className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed"
               style={{ color: "var(--text-secondary)" }}
             >
-              One credit system for all actions. No surprise charges. 14-day free
-              trial on every plan.
+              One credit system for all actions. No surprise charges. Pick a plan
+              and your agent goes live instantly.
             </p>
           </ScrollReveal>
 
@@ -346,7 +346,7 @@ export default function PricingClient() {
                           }
                     }
                   >
-                    Start free trial
+                    Get Started
                   </Link>
 
                   <div
@@ -612,8 +612,8 @@ export default function PricingClient() {
       </section>
 
       <CTABanner
-        headline="Start your 14-day free trial"
-        subtitle="Full access to all features. No credit card required."
+        headline="Ready to grow with your AI?"
+        subtitle="Pick a plan and your agent goes live today."
       />
     </main>
   );
