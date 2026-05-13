@@ -67,7 +67,13 @@ export default function MarketingFooter() {
         <div className="grid grid-cols-2 gap-10 sm:grid-cols-4">
           {/* Brand */}
           <div className="col-span-2 sm:col-span-1">
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2.5">
+              <img
+                src="/icons/icon-192x192.png"
+                alt=""
+                aria-hidden="true"
+                className="h-7 w-7"
+              />
               <span
                 className="text-lg font-semibold tracking-tight"
                 style={{

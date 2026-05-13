@@ -158,8 +158,14 @@ export default function MarketingNav() {
             : "bg-transparent"
         )}
       >
-        {/* Logo */}
-        <Link href="/" className="flex items-center gap-2">
+        {/* Logo — brain mark + wordmark */}
+        <Link href="/" className="flex items-center gap-2.5">
+          <img
+            src="/icons/icon-192x192.png"
+            alt=""
+            aria-hidden="true"
+            className="h-7 w-7"
+          />
           <span
             className="text-lg font-semibold tracking-tight"
             style={{
